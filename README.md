@@ -2,8 +2,6 @@
 
 This repository contains the code for a creative 3D website landing page built with **Next.js**, **Prismic**, **Three.js**, **Tailwind CSS**, and **GSAP**. 
 
-This project was built by **Sahil Mane** following a YouTube video tutorial series, and utilizes some image assets from the original repository by `bouzayenilyes`.
-
 ## Overview
 
 In this project, we aim to build a sleek and modern personal portfolio for showcasing work, skills, and projects. This includes:
